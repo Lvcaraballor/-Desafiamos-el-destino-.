@@ -23,6 +23,9 @@ El proyecto toma como referencia emocional la canción «Desafiando el destino»
 ├── script.js
 ├── README.md
 ├── AGENTS.md
+├── .github/
+│   └── workflows/
+│       └── pages.yml
 └── assets/
     ├── sello.svg
     ├── sobre-estrellado.svg
@@ -49,13 +52,11 @@ Abre `index.html` directamente en un navegador moderno o sirve la carpeta con un
 
 ## Publicar en GitHub Pages
 
-1. Sube los archivos a la rama `main` del repositorio.
-2. En GitHub, abre **Settings → Pages**.
-3. En **Build and deployment**, selecciona **Deploy from a branch**.
-4. Elige la rama **main** y la carpeta **/(root)**; guarda los cambios.
-5. Espera a que finalice la acción de publicación y abre la URL que GitHub muestre en **Settings → Pages**.
+El workflow `.github/workflows/pages.yml` publica automáticamente el contenido estático de la raíz al subir cambios a `main`; también puede iniciarse manualmente desde **Actions**. No requiere compilación ni dependencias.
 
-Este sitio no requiere build, dependencias, configuración de rutas ni workflow personalizado. Usa rutas relativas para funcionar en GitHub Pages.
+Para usar publicación directa desde la rama, abre **Settings → Pages → Build and deployment**, selecciona **Deploy from a branch**, y elige **main** y **/(root)**.
+
+El sitio no requiere proceso de compilación ni dependencias. Usa rutas relativas para funcionar en GitHub Pages.
 
 ## Créditos y atribuciones
 
