@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3ead9">
+    <meta name="description" content="Un libro íntimo de cinco cartas sobre el amor, la distancia y todo lo que permanece.">
+    <title>¿Desafiamos el destino? — Un libro de cartas</title>
+    <link rel="icon" href="assets/sello.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-grain" aria-hidden="true"></div>
+    <main class="experience" id="experience">
+      <header class="topbar">
+        <a class="wordmark" href="#inicio" aria-label="Volver a la portada">cartas para quedarse</a>
+        <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <span id="music-label">Encender música</span>
+        </button>
+      </header>
+
+      <section class="book" aria-live="polite" tabindex="-1">
+        <div class="book-shadow" aria-hidden="true"></div>
+        <div class="book-spine" aria-hidden="true"></div>
+
+        <section class="cover page is-active" id="cover" aria-labelledby="book-title">
+          <div class="cover-inner">
+            <p class="eyebrow">un libro de cartas · para leer despacio</p>
+            <img class="cover-art" src="assets/sobre-estrellado.svg" alt="" width="340" height="270">
+            <h1 id="book-title">¿Desafiamos<br><em>el destino?</em></h1>
+            <p class="cover-quote">«Si no recuerdas lo mucho que te quiero, yo te lo diré. Si se apagan las estrellas en el cielo, las encenderé. Y cuando el paso del tiempo te dé miedo, yo lo frenaré. Y me quedo contigo, desafiando el destino».</p>
+            <button class="start-button" id="start-reading" type="button">
+              <span>Comenzar nuestra historia</span><span aria-hidden="true">↗</span>
+            </button>
+            <p class="cover-footnote">cinco cartas · una promesa</p>
+          </div>
+          <span class="cover-corner corner-top" aria-hidden="true">✳</span>
+          <span class="cover-corner corner-bottom" aria-hidden="true">✳</span>
+        </section>
+
+        <section class="letter page" id="letter" aria-labelledby="letter-title" hidden>
+          <div class="letter-content" id="letter-content"></div>
+        </section>
+
+        <section class="ending page" id="ending" aria-labelledby="ending-title" hidden>
+          <div class="ending-inner">
+            <span class="ending-star" aria-hidden="true">✳</span>
+            <p class="eyebrow">la última página, no la última palabra</p>
+            <h2 id="ending-title">Si alguna vez<br><em>vuelves a leerme…</em></h2>
+            <p class="ending-copy">Que sea en una noche tranquila, cuando el mundo por fin guarde silencio. Entre estas páginas dejé lo que el tiempo no supo llevarse: la certeza de que, aun lejos, hubo un lugar donde siempre pudiste volver.</p>
+            <p class="ending-signature">Aquí. Siempre.</p>
+            <button class="restart-button" id="restart-reading" type="button">Volver a la primera carta <span aria-hidden="true">↺</span></button>
+          </div>
+          <img class="ending-art" src="assets/sobre-estrellado.svg" alt="" width="340" height="270">
+        </section>
+      </section>
+
+      <footer class="reader-controls" id="reader-controls" hidden>
+        <div class="progress-row">
+          <span class="progress-label" id="progress-label">Carta 1 de 5</span>
+          <span class="progress-caption">una historia escrita a mano</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progress-track">
+          <span class="progress-fill" id="progress-fill"></span>
+        </div>
+        <nav class="navigation" aria-label="Navegación de cartas">
+          <button class="nav-button previous" id="previous" type="button" aria-label="Carta anterior" disabled><span aria-hidden="true">←</span> Anterior</button>
+          <span class="page-dots" id="page-dots" aria-label="Cartas"></span>
+          <button class="nav-button next" id="next" type="button">Siguiente <span aria-hidden="true">→</span></button>
+        </nav>
+      </footer>
+      <p class="keyboard-hint" id="keyboard-hint">Usa ← → para pasar las páginas</p>
+    </main>
+    <noscript><p class="noscript-note">Este libro necesita JavaScript para abrir sus cartas. Actívalo para continuar.</p></noscript>
+  </body>
+</html>
