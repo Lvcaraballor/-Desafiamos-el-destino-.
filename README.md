@@ -1,6 +1,6 @@
 # ¿Desafiamos el destino?
 
-Una experiencia literaria digital en forma de libro de correspondencia personal. La lectura recorre cinco cartas sobre el amor, la distancia, la nostalgia, el miedo a perder a alguien y la decisión de permanecer. Las cartas I y II incluyen los textos compartidos para este proyecto; las cartas III, IV y V son espacios preparados para incorporar escritos originales.
+Una experiencia literaria digital en forma de libro de correspondencia personal. La lectura recorre siete cartas sobre el amor, la distancia, la nostalgia, el miedo a perder a alguien y la decisión de permanecer. Las cartas incorporan los textos personales compartidos para este proyecto.
 
 ## Concepto e inspiración
 
@@ -33,14 +33,15 @@ El proyecto toma como referencia emocional la canción «Desafiando el destino»
 ## Funcionalidades
 
 - Portada ilustrada y apertura animada del libro.
-- Cinco cartas con numeración, fechas editables y navegación anterior/siguiente; la Carta II ocupa dos páginas y la Carta III se distribuye en seis.
-- Barra de progreso sobre las once páginas de lectura y navegación directa al inicio de cada carta.
+- Siete cartas con numeración, fechas editables y navegación anterior/siguiente; las cartas II, III, IV, V, VI y VII ocupan dos, seis, cuatro, cuatro, cuatro y cuatro páginas, respectivamente.
+- Contador por carta y página, barra de progreso sobre las veinticinco páginas de lectura y navegación directa al inicio de cada carta.
 - Texto largo que continúa verticalmente sin reducir el tamaño para encajar en una sola página.
-- Barra de progreso y navegación directa entre cartas.
 - Controles de teclado (flechas izquierda/derecha) y deslizamiento táctil.
 - Botón para volver a la portada desde cualquier carta.
+- Enlace al tema «Desafiando el destino» en Spotify desde su mención en la Carta II.
+- Epílogo nocturno con aparición pausada de «¿Desafiamos el destino?» y opciones para volver a la portada o releer las cartas.
 - Música ambiental sintetizada en el navegador, siempre iniciada manualmente y con control de encendido/apagado.
-- Adaptación a móviles, tablets y pantallas grandes; los textos de las cartas III, IV y V están reservados para escritos originales.
+- Adaptación a móviles, tablets y pantallas grandes; las cartas extensas conservan los párrafos y continúan en páginas consecutivas.
 
 ## Abrir localmente
 
@@ -58,6 +59,6 @@ Este sitio no requiere build, dependencias, configuración de rutas ni workflow 
 
 ## Créditos y atribuciones
 
-- Concepto, textos y recursos SVG creados para este sitio; la Carta II se conserva según el texto suministrado por la autora del proyecto.
+- Concepto y recursos SVG creados para este sitio; los textos personales se incorporaron según los originales suministrados por la autora.
 - Referencia emocional: «Desafiando el destino», de María Becerra. No se incluyen letras de la canción.
 - Cormorant Garamond, Lora y Caveat: distribuidas mediante Google Fonts.

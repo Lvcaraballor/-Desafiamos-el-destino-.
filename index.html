@@ -38,7 +38,7 @@
             <button class="start-button" id="start-reading" type="button">
               <span>Comenzar nuestra historia</span><span aria-hidden="true">↗</span>
             </button>
-            <p class="cover-footnote">cinco cartas · una pregunta</p>
+            <p class="cover-footnote">siete cartas · una pregunta</p>
           </div>
           <span class="cover-corner corner-top" aria-hidden="true">✳</span>
           <span class="cover-corner corner-bottom" aria-hidden="true">✳</span>
@@ -47,14 +47,24 @@
         <section class="letter page" id="letter" aria-labelledby="letter-title" hidden>
           <div class="letter-content" id="letter-content"></div>
         </section>
+
+        <section class="ending page" id="ending" aria-labelledby="ending-title" hidden>
+          <div class="ending-inner">
+            <h2 id="ending-title" aria-live="polite" hidden>¿Desafiamos el destino?</h2>
+            <div class="ending-actions" id="ending-actions" hidden>
+              <button class="ending-button ending-home" id="return-to-cover" type="button">Volver a la portada</button>
+              <button class="ending-button ending-reread" id="reread-letters" type="button">Releer las cartas</button>
+            </div>
+          </div>
+        </section>
       </section>
 
       <footer class="reader-controls" id="reader-controls" hidden>
         <div class="progress-row">
-          <span class="progress-label" id="progress-label">Carta 1 de 5</span>
+          <span class="progress-label" id="progress-label">Carta 1 de 7</span>
           <span class="progress-caption">una historia escrita a mano</span>
         </div>
-        <div class="progress-track" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progress-track">
+        <div class="progress-track" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0" id="progress-track">
           <span class="progress-fill" id="progress-fill"></span>
         </div>
         <nav class="navigation" aria-label="Navegación de cartas">

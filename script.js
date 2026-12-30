@@ -18,6 +18,10 @@ const letters = [
     title: "Llorar es parte de esto, ¿ok?",
     subtitle: "Hay cosas que no consigo decir en voz alta, pero que terminan saliendo de alguna manera.",
     highlightEnding: "Y supongo que así es, que también es parte del proceso.",
+    songLink: {
+      phrase: "Desafiando el destino",
+      url: "https://open.spotify.com/search/Desafiando%20el%20destino%20Maria%20Becerra%20Live%20Version"
+    },
     pageBreakAfter: 2,
     paragraphs: [
       "Siendo como soy, melancólica, nostálgica y llena de añoranzas (por definirme en pocas palabras), es muy probable que piense más en lo que quedó atrás que en lo que viene. Sé que no han sido tiempos fáciles, ni para ti ni para mí. Sé que nuestros sueños se ven un poco más lejos y más difíciles que siempre. Y la verdad, no tengo una respuesta para eso, creo que ni siquiera la esperanza de saber qué va a pasar.",
@@ -58,17 +62,91 @@ const letters = [
   },
   {
     date: "Fecha por añadir",
-    title: "Entre la ausencia y el recuerdo",
+    title: "Morí en su vida",
     subtitle: "",
-    paragraphs: [],
-    placeholder: true
+    pageBreaks: [2, 4, 6],
+    highlights: [
+      "Pero hay gente que simplemente decidió no tenerme más en su vida",
+      "todo lo que me sostenía me soltó",
+      "Me borró de su vida sin explicación",
+      "Con estas personas sentí que me mataron en su vida",
+      "No deberían, pero soy más recuerdos que persona"
+    ],
+    closingHighlight: "No deberían, pero soy más recuerdos que persona",
+    paragraphs: [
+      "Nunca me había sentido tan sola, y no hablo solo de compañía. Nadie está despierto a esta hora; vivo al revés de los demás y no sé si es mi culpa. Pero hay gente que simplemente decidió no tenerme más en su vida, y todavía no encuentro el motivo.",
+      "Creo que te acuerdas de Elida, aunque nunca te conté mucho de ella. Era uno de mis polos a tierra, estuvo ahí cuando la necesité y creo que yo también estuve para ella. Volvió al país y celebramos mi cumpleaños juntas. Espero que esto no te incomode y lo entiendas, pero de verdad la quería mucho. Había tanta complicidad y comprensión que era una de las personas que me sostenían.",
+      "La última vez que la vi fue el día de mi cumpleaños, y no porque no pudiéramos. Le escribí y le reclamé por tantos lados, la busqué, y nunca apareció. Era raro, porque seguía publicando cosas y saliendo con más gente; incluso compartíamos la ubicación. Simplemente desapareció. Sé que está bien, pero no porque ella me lo dijera, sino por otros.",
+      "Fernanda, sentí que simplemente dejé de servirle. No soy de muchas amigas y sé que no soy fácil de entender, pero todo lo que me sostenía me soltó. Sigue sin responderme y es una tusa rara: a veces la odio y a veces me siento culpable. Hay otra chica que conocí y que, inevitablemente, a veces me la recuerda, y la melancolía y la tristeza son demasiado para mi pobre pecho. Le dije que me recordaba a una vieja amiga; no le molestó, pero no lo puedo evitar.",
+      "No sé qué pasó. Ni siquiera hubo un punto de quiebre, una mala situación o una discusión. Me borró de su vida sin explicación, y no sé si lo merecía o si simplemente pasó. Cuando volví a la Uni fue la última vez que me escribió, y no para preguntar por mí, sino por trabajo. Nunca más volvió.",
+      "También me pasó con mis amigos de la Uni. Era de esperarse, pero tenía un poco de esperanza con ellos; pensé que me recordarían o me buscarían. No los puedo culpar: teníamos ritmos de vida distintos y, aunque supiéramos los unos de los otros, simplemente ya no funcionó. María y Sofía siempre me van a doler, porque de verdad pensé que eran mi grupo ideal. Ahora ni siquiera me invitan a sus cosas, aun sabiendo que sigo en ese grupo. La cortada de cara fue dura. Espero que no haya sido intencional, y que sepan que siempre las voy a querer y les voy a agradecer por todo.",
+      "Con estas personas sentí que me mataron en su vida: dejé de existir en su mente, pero ellas siguen vivas en la mía. No deberían, pero soy más recuerdos que persona."
+    ],
+    placeholder: false
   },
   {
     date: "Fecha por añadir",
-    title: "A pesar del destino",
+    title: "Siempre ganaba el amor",
+    subtitle: "No dejé de quererte, solo dejé de saber cómo estar en tu vida.",
+    pageBreaks: [2, 4, 5],
+    highlights: [
+      "siempre ganaba el amor",
+      "Siento que cuando más necesité compañía, nadie estuvo, ni tú",
+      "No sé quién soy",
+      "Siempre te amaré, Fernanda, como hermana y amiga",
+      "no he sentido que pertenezca a tu vida",
+      "no tengo a nadie más, y todo lo que creía tener ya no está"
+    ],
+    closingHighlight: "no tengo a nadie más, y todo lo que creía tener ya no está",
+    paragraphs: [
+      "El objetivo de estas cartas es expresarte lo que siento. Lo anterior fue un poco de contexto y de chisme, para que supieras algunas cosas.",
+      "Fernanda, este año te odié, te extrañé, te lloré, te olvidé y te recordé. Fueron muchos sentimientos fuertes, pero te juro que siempre ganaba el amor, y que lo demás eran sentimientos involuntarios que no sabía manejar.",
+      "Si no me viste o no me sentiste, fue porque lo decidí. Consciente o inconscientemente, no lo sé, pero lo hice. Siento que ya no soy parte de tu vida, y me da mucho enojo no ser ya alguien a quien le cuentas las cosas, tener que enterarme de tu vida por otras personas, que ya no me necesites, que yo no figure, y que cuando figuro sea solo por un momento. Siento que cuando más necesité compañía, nadie estuvo, ni tú.",
+      "Pasaron tantas cosas e hice tantas otras que ni sé quién soy. ¿Te acuerdas de Samuel, el chico de Estados Unidos? Hace poco me escribió y lo bloqueé, porque me hizo recordar a alguien que ya no soy. No sé quién soy. Siento que al perder a las personas que me mantenían aquí, también me perdí a mí, y no sé cómo volver, o si quiero.",
+      "Siempre te amaré, Fernanda, como hermana y amiga, pero no puedo seguir sintiéndome así contigo. No es bueno ni para ti ni para mí, y la situación se repite cuando llega una persona nueva a tu vida. Antes de continuar quiero aclarar que tu novio no me cae mal. No lo conozco, y si te hace feliz y te quita cualquier mal que tengas ahora, quiero que sepa que le estaré agradecida de por vida, porque hace lo que yo no puedo.",
+      "Sueno medio lesbiana, lo sé, pero sabes que mi cariño es de amistad pura. Es solo que últimamente no he sentido que pertenezca a tu vida. No he podido verte, aunque lo quiera con el alma, porque me duele entender que ahora hay alguien más importante que yo. Y si no soy importante para ti, ¿para quién lo soy? No tengo a quién contarle las cosas ni con quién ir a llorar. No puedo hablar de esto. Sé que debería decírtelo a la cara, de forma más directa, pero no me da la cara, porque siento que me estoy victimizando y que sueno como una boba que solo quiere atención. Pero es que, Fernanda, no tengo a nadie más, y todo lo que creía tener ya no está."
+    ],
+    placeholder: false
+  },
+  {
+    date: "Fecha por añadir",
+    title: "Cómo seguir…",
     subtitle: "",
-    paragraphs: [],
-    placeholder: true
+    pageBreaks: [2, 4, 5],
+    highlights: [
+      "Eso sería peor",
+      "Yo me busqué esto",
+      "de verdad no quiero perderte",
+      "yo quería tener a alguien que estuviera para mí, y no hubo nadie",
+      "¿qué debería hacer?",
+      "No sé, Fernanda, y no lo sabré"
+    ],
+    closingHighlight: "No sé, Fernanda, y no lo sabré",
+    paragraphs: [
+      "No espero una respuesta completa, ni que sientas que tienes que hacer algo por obligación con lo que te comparto. Eso sería peor.",
+      "Siento que nada de lo que haga o diga alcanza a explicar mi comportamiento de estos últimos tiempos. Sé que te abandoné, que no estás pasando por situaciones fáciles y que te sientes mal. Sé lo de tu casa, tu plata y tu futuro. Yo me busqué esto, pero a veces me duele que no me cuentes las cosas, porque sé que en otro momento lo habrías hecho.",
+      "Fernanda, si te escribo esto es porque de verdad no quiero perderte. No sé si las cosas van a cambiar para bien o para mal. Ni siquiera sé si vas a recibir esto, o si tendré la valentía de verte a la cara una vez más con todo esto que te cuento.",
+      "Sé que eres una persona que ama mucho, y me alegra que hayas encontrado a alguien que te acompañe. Pero a veces siento que cuando esa persona no está, estoy yo, y cuando llega alguien, yo paso a la banca. No es de ahora, siempre lo sentí así. Cuando algo te lastimaba, yo estaba ahí; cuando había otra persona, mi cariño ya no importaba tanto. Al principio simplemente lo acepté, pero en este último tiempo yo quería tener a alguien que estuviera para mí, y no hubo nadie.",
+      "Como le dije a Juanita hace poco: si las personas que siempre pensé que iban a estar no estuvieron en el peor momento, pero las que conozco hace poco sí estuvieron, se preocuparon, me apoyaron y me escucharon sin interrumpirme, ¿qué debería hacer?",
+      "No sé, Fernanda, y no lo sabré."
+    ],
+    placeholder: false
+  },
+  {
+    date: "Fecha por añadir",
+    title: "Antes de cerrar",
+    subtitle: "",
+    pageBreaks: [2, 3, 4],
+    highlightEnding: "Ojalá nos veamos pronto.",
+    closingHighlight: "Ojalá nos veamos pronto.",
+    paragraphs: [
+      "Fernanda, hasta aquí llega lo que tenía guardado. No fue fácil escribirlo, y seguro no lo dije de la mejor manera.",
+      "Perdón por desaparecer y por dejar que el silencio hablara por mí. No busco culpables ni quiero que me respondas por obligación. Solo quería que supieras qué había detrás de mi distancia, y que me entiendas un poquito, a tu ritmo.",
+      "No sé qué forma va a tener nuestra amistad de ahora en adelante, pero me gustaría que la descubriéramos juntas. Podemos empezar por algo pequeño: una peli en tu cama, sin tener que hablar de todo de una vez.",
+      "Lo que leíste es muy mío. Por favor, no lo compartas; lo dejo en tus manos porque todavía confío en ellas.",
+      "Te quiero, Fernanda. No sé qué viene después de esta carta, pero me gustaría que todavía hubiera un después para nosotras. Ojalá nos veamos pronto."
+    ],
+    placeholder: false
   }
 ];
 
@@ -89,9 +167,12 @@ const readingPages = letters.flatMap((letter, chapterIndex) => {
 const cover = document.querySelector("#cover");
 const letterPage = document.querySelector("#letter");
 const letterContent = document.querySelector("#letter-content");
+const ending = document.querySelector("#ending");
 const controls = document.querySelector("#reader-controls");
 const homeButton = document.querySelector("#home-button");
 const startButton = document.querySelector("#start-reading");
+const returnToCoverButton = document.querySelector("#return-to-cover");
+const rereadLettersButton = document.querySelector("#reread-letters");
 const previousButton = document.querySelector("#previous");
 const nextButton = document.querySelector("#next");
 const progressLabel = document.querySelector("#progress-label");
@@ -119,7 +200,11 @@ letters.forEach((_, index) => {
 });
 
 function renderParagraph(paragraph, text, letter) {
-  const phrases = [...(letter.highlights ?? []), ...(letter.highlightEnding ? [letter.highlightEnding] : [])];
+  const phrases = [
+    ...(letter.highlights ?? []),
+    ...(letter.highlightEnding ? [letter.highlightEnding] : []),
+    ...(letter.songLink ? [letter.songLink.phrase] : [])
+  ];
   const matches = phrases
     .map((phrase) => ({ phrase, start: text.indexOf(phrase) }))
     .filter((match) => match.start >= 0)
@@ -134,6 +219,18 @@ function renderParagraph(paragraph, text, letter) {
   matches.forEach(({ phrase, start }) => {
     if (start < cursor) return;
     if (start > cursor) paragraph.append(document.createTextNode(text.slice(cursor, start)));
+    if (letter.songLink?.phrase === phrase) {
+      const link = document.createElement("a");
+      link.className = "letter-song-link";
+      link.href = letter.songLink.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = phrase;
+      link.setAttribute("aria-label", `Buscar «${phrase}» de Maria Becerra en Spotify (se abre en una pestaña nueva)`);
+      paragraph.append(link);
+      cursor = start + phrase.length;
+      return;
+    }
     const emphasis = document.createElement("span");
     emphasis.className = phrase === letter.closingHighlight
       ? "letter-emphasis letter-emphasis--closing"
@@ -152,6 +249,14 @@ function renderLetter(index, page) {
   letterPage.classList.toggle("letter--featured", index === 1);
   letterPage.classList.toggle("letter--2026", index === 2);
   letterPage.classList.toggle("letter--year-end", index === 2 && page.pageIndex === page.pageCount - 1);
+  letterPage.classList.toggle("letter--absence", index === 3);
+  letterPage.classList.toggle("letter--absence-ending", index === 3 && page.pageIndex === page.pageCount - 1);
+  letterPage.classList.toggle("letter--vulnerable", index === 4);
+  letterPage.classList.toggle("letter--vulnerable-ending", index === 4 && page.pageIndex === page.pageCount - 1);
+  letterPage.classList.toggle("letter--uncertain", index === 5);
+  letterPage.classList.toggle("letter--uncertain-ending", index === 5 && page.pageIndex === page.pageCount - 1);
+  letterPage.classList.toggle("letter--reconciliation", index === 6);
+  letterPage.classList.toggle("letter--reconciliation-ending", index === 6 && page.pageIndex === page.pageCount - 1);
 
   const meta = document.createElement("div");
   meta.className = "letter-meta";
@@ -193,8 +298,8 @@ function renderLetter(index, page) {
   flower.alt = "";
   flower.width = 21;
   flower.height = 30;
-  divider.append(flower);
-  if (index === 2 && page.pageIndex === 0) {
+  if (index !== 4 && index !== 5) divider.append(flower);
+  if ((index === 2 || index === 3 || index === 4 || index === 5 || index === 6) && page.pageIndex === 0) {
     const memoryPhoto = document.createElement("img");
     memoryPhoto.className = "letter-memory-photo";
     memoryPhoto.src = "assets/foto-analogica.svg";
@@ -240,14 +345,15 @@ function renderLetter(index, page) {
 }
 
 function showPage(index) {
-  if (index < -1 || index >= readingPages.length) return;
+  if (index < -1 || index > readingPages.length) return;
   currentPage = index;
   cover.hidden = index !== -1;
-  letterPage.hidden = index < 0;
-  controls.hidden = index < 0;
-  keyboardHint.hidden = index < 0;
+  letterPage.hidden = index < 0 || index === readingPages.length;
+  ending.hidden = index !== readingPages.length;
+  controls.hidden = index < 0 || index === readingPages.length;
+  keyboardHint.hidden = index < 0 || index === readingPages.length;
 
-  if (index >= 0) {
+  if (index >= 0 && index < readingPages.length) {
     const page = readingPages[index];
     renderLetter(page.chapterIndex, page);
     progressLabel.textContent = `Carta ${page.chapterIndex + 1} de ${letters.length}${page.pageCount > 1 ? ` · página ${page.pageIndex + 1} de ${page.pageCount}` : ""}`;
@@ -256,7 +362,7 @@ function showPage(index) {
     progressTrack.setAttribute("aria-valuenow", String(index + 1));
     previousButton.disabled = index === 0;
     nextButton.innerHTML = index === readingPages.length - 1
-      ? 'Portada <span aria-hidden="true">↶</span>'
+      ? 'Cierre <span aria-hidden="true">→</span>'
       : 'Siguiente <span aria-hidden="true">→</span>';
     pageDots.querySelectorAll(".page-dot").forEach((dot, dotIndex) => {
       if (dotIndex === page.chapterIndex) dot.setAttribute("aria-current", "true");
@@ -264,7 +370,7 @@ function showPage(index) {
     });
   }
 
-  const activePage = index === -1 ? cover : letterPage;
+  const activePage = index === -1 ? cover : index === readingPages.length ? ending : letterPage;
   activePage.classList.remove("page-turn");
   void activePage.offsetWidth;
   activePage.classList.add("page-turn");
@@ -276,16 +382,19 @@ function showPage(index) {
 }
 
 function advance() {
-  if (currentPage === readingPages.length - 1) showPage(-1);
-  else if (currentPage >= 0) showPage(currentPage + 1);
+  if (currentPage === readingPages.length - 1) showPage(readingPages.length);
+  else if (currentPage >= 0 && currentPage < readingPages.length) showPage(currentPage + 1);
 }
 
 function goBack() {
-  if (currentPage > 0) showPage(currentPage - 1);
+  if (currentPage === readingPages.length) showPage(readingPages.length - 1);
+  else if (currentPage > 0) showPage(currentPage - 1);
 }
 
 startButton.addEventListener("click", () => showPage(0));
 homeButton.addEventListener("click", () => showPage(-1));
+returnToCoverButton.addEventListener("click", () => showPage(-1));
+rereadLettersButton.addEventListener("click", () => showPage(0));
 previousButton.addEventListener("click", goBack);
 nextButton.addEventListener("click", advance);
 
